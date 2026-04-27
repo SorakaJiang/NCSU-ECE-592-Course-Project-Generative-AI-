@@ -1,0 +1,16 @@
+\begin{table}[h]
+\centering
+\caption{Main results on PopQA. CE = Cross-Encoder.}
+\label{tab:main}
+\begin{tabular}{lcccc}
+\toprule
+Method & Accuracy $\uparrow$ & F1 $\uparrow$ & Halluc. Rate $\downarrow$ & Abstention \% \\
+\midrule
+Vanilla RAG & 0.529 & 0.247 & 0.418 & 0.053 \\
+CRAG-style & 0.441 & 0.217 & 0.335 & 0.224 \\
+Ours (CE filter) & 0.587 & 0.282 & 0.319 & 0.094 \\
+Ours (CE + Abstain) & 0.587 & 0.282 & 0.319 & 0.094 \\
+Ours (NLI + Abstain) & 0.076 & 0.035 & 0.069 & 0.854 \\
+\bottomrule
+\end{tabular}
+\end{table}

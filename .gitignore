@@ -1,0 +1,31 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large downloaded model/cache directories
+models/
+.cache/
+
+# Runtime logs and temporary archives
+logs/
+*.zip
+
+# Scratch/raw data that should be regenerated or supplied separately
+data/raw/
+data/pubhealth/
+
+# Smoke-test output is not part of the final experiment artifacts
+results/smoke_dummy.json
+
+# Local editor and OS noise
+.DS_Store
+.vscode/
+.idea/
+
+# Course prompt / intermediate report files kept locally but not needed for code reproduction
+NCSU ECE592 Course Project_ Generative AI (2).docx
+jjiang34_Project_Milestone_Report (1).pdf
+jjiang34_Project_Proposal (1) (2).pdf

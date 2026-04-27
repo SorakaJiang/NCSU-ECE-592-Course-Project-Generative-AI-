@@ -1,0 +1,18 @@
+# Blackwell / sm_120 GPUs need a PyTorch wheel built with CUDA 12.8+.
+# Install the torch stack separately from scripts/00_setup.sh or:
+#   pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu130
+transformers==4.36.0
+accelerate==0.25.0
+sentence-transformers==2.7.0
+datasets==2.16.0
+pandas<3
+numpy<2
+scipy
+matplotlib
+seaborn
+jsonlines
+tqdm
+sentencepiece
+protobuf
+safetensors
+huggingface-hub
